@@ -1,0 +1,6 @@
+{
+  "name": "Dasher 1 · Unit 6 Story Time & 3D Tug of War",
+  "description": "Interactive classroom web application and 3D real-life Tug of War game for Dasher 1 Unit 6 Lesson 4 (Mum's New Dance) with studio-recorded native English speaker audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

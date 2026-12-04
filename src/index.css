@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes wobbleHead {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-12deg) translateY(-2px); }
+  75% { transform: rotate(12deg) translateY(-2px); }
+}
+
+@keyframes wiggleEar {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  30% { transform: scale(1.08) rotate(-8deg); }
+  65% { transform: scale(1.08) rotate(8deg); }
+}
+
+@keyframes danceBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-wobble {
+  animation: wobbleHead 0.7s ease-in-out infinite;
+}
+
+.animate-wiggle {
+  animation: wiggleEar 0.5s ease-in-out infinite;
+}
+
+.animate-dance {
+  animation: danceBounce 0.9s ease-in-out infinite;
+}
